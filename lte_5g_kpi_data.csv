@@ -1,0 +1,7 @@
+Site_ID,Technology,Latency,Throughput,Packet_Loss,Availability,Call_Drop_Rate
+S001,4G LTE,45,55,1.2,99.1,1.5
+S002,5G NR,12,145,0.4,99.8,0.5
+S003,4G LTE,130,20,6.2,93.2,7.1
+S004,5G NR,18,160,0.6,99.7,0.7
+S005,4G LTE,75,40,3.1,96.5,3.2
+S006,5G NR,15,155,0.5,99.6,0.6
